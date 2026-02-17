@@ -1,0 +1,402 @@
+[
+  {
+    "id": "1000000-gingerthegiraffe",
+    "title": "Ginger the Giraffe",
+    "author": "T.Albert",
+    "genre": "kids",
+    "tag": "new releases",
+    "summary": "Read this warm tale of camaraderie and affection set in the wild and beautiful Savannah in our free illustrated kid's book. Ginger the giraffe uses her long neck to save the other animals from the blazing forest fire."
+  },
+  {
+    "id": "1000001-hideandseek",
+    "title": "Hide and Seek",
+    "author": "T.Albert",
+    "genre": "kids",
+    "tag": "trending",
+    "summary": "A simple game of hide-and-seek leads the children into the adventure of their lives. An exciting story that will have little readers turning the pages, eager to know what comes next."
+  },
+  {
+    "id": "1000002-thecaseofthemissingsmile",
+    "title": "The Case of the Missing Smile",
+    "author": "T.Albert",
+    "genre": "kids",
+    "tag": "trending",
+    "summary": "The Case of The Missing Smile is about a little girl who lost her smile. Not because she was unhappy, but because she was afraid of losing a friend - the Tooth Fairy.Detective Peterson is trying to find where Sally Sue lost her beautiful smile."
+  },
+  {
+    "id": "1000003-woodlandschool",
+    "title": "Woodland School",
+    "author": "T.Albert",
+    "genre": "kids",
+    "tag": "new releases, trending",
+    "summary": "The class took a little train and went deep into the woods on their first school trip. But things didn’t go as planned and a whirlwind of adventure unfolds in this wonderful free bedtime storybook."
+  },
+  {
+    "id": "1000004-captainfantastic",
+    "title": "Captain Fantastic",
+    "author": "T.Albert",
+    "genre": "kids",
+    "tag": "new releases",
+    "summary": "An exciting space journey for children with Captain Fantastic. Will Captain Fantastic be able to save the day? Every young reader will want to find the answer to that."
+  },
+  {
+    "id": "1000005-dylanthedragon",
+    "title": "Dylan The Dragon",
+    "author": "T.Albert",
+    "genre": "kids",
+    "tag": "trending",
+    "summary": "In this classic tale, Dylan learns to make friends despite obstacles. And when the happily ever after arrives, both the dragon and the reader have learnt a thing or two about relationships."
+  },
+  {
+    "id": "1000006-jessietherabbit",
+    "title": "Jessie The Rabbit",
+    "author": "T.Albert",
+    "genre": "kids",
+    "tag": "new releases, trending",
+    "summary": "Jessie is a lively and adorable rabbit with a playful personality. Known for her silky fur and expressive eyes, she hops around with boundless energy, bringing joy to everyone she encounters. With a mischievous nature, she loves exploring her surroundings, munching on fresh greens, and snuggling up in cozy corners."
+  },
+  {
+    "id": "1000007-doyouwonderwhybugsaregood",
+    "title": "Do You Wonder Why Bugs Are Good?",
+    "author": "T.Albert",
+    "genre": "kids",
+    "tag": "trending",
+    "summary": "Those little beauties have inspired so many stories. But where oh where did they get their name from? Why are they called the ladybugs? A tale that tells us emphatically that everything on earth has a purpose to serve. "
+  },
+  {
+    "id": "1000008-atricktrike",
+    "title": "A Trick Trike",
+    "author": "T.Albert",
+    "genre": "kids",
+    "tag": "new releases",
+    "summary": "A Trick Trike is a children's book about a boy named Little Ross who is sad because he doesn't have a new tricycle like the other children. Instead, he has an old hand-me-down trike."
+  },
+  {
+    "id": "1000009-upintheair",
+    "title": "Up In The Air",
+    "author": "T.Albert",
+    "genre": "kids",
+    "tag": "new releases, trending",
+    "summary": "A fun story that will capture capture the children's imagination with colorful illustrations and catchy rhyme and rhythm."
+  },
+  {
+    "id": "1000010-bubblefun",
+    "title": "Bubble Fun",
+    "author": "T.Albert",
+    "genre": "kids",
+    "tag": "new releases",
+    "summary": "A frothy, little tale of fun and games. A playful book full of wonderful illustrations and quirky tricks that will have every child wanting to reach for the wand and become a bubble scientist."
+  },
+  {
+    "id": "1000011-hectorthehermitcrab",
+    "title": "Hector The Hermit Crab",
+    "author": "T.Albert",
+    "genre": "kids",
+    "tag": "new releases, trending",
+    "summary": "When Jimmy and Tammy bring home an unusual pet, they thought all was fine. But then it struck them that their pet wasn't happy at all."
+  },
+  {
+    "id": "1000012-thusspokezarathustra",
+    "title": "Thus Spoke Zarathustra",
+    "author": "Friedrich Nietzsche",
+    "genre": "philosophy",
+    "tag": "trending",
+    "summary": "Thus Spoke Zarathustra is Nietzsche’s philosophical-literary masterpiece. Nietzsche develops in this text his most important ideas but he does so by embedding them in a fictional story. So in this text we find the most powerful expression of his idea of presenting philosophy as fiction"
+  },
+  {
+    "id": "1000013-theraven",
+    "title": "The Raven",
+    "author": "Edgar Allan Poe",
+    "genre": "mystery",
+    "tag": "trending",
+    "summary": "'The Raven' is a narrative poem by American writer Edgar Allan Poe. First published in January 1845, the poem is often noted for its musicality, stylized language, and supernatural atmosphere."
+  },
+  {
+    "id": "1000014-theplaybook",
+    "title": "The Playbook",
+    "author": "NFL",
+    "genre": "sports",
+    "tag":"new releases",
+    "summary": "NFL Way to Play seeks to apply science, research, data and experience to promote proper play hnique, protect players from unnecessary risk and foster culture change to attain onfield excellence at all levels of the game."
+  },
+  {
+    "id": "1000015-thecantervilleghost",
+    "title": "The Canterville Ghost",
+    "author": "Oscar Wilde",
+    "genre": "horror",
+    "tag": "trending",
+    "summary": "The Canterville Ghost is a short story written by Oscar Wilde. What the author achieves with this work is proof of his mastery, his knowledge of the literary language, and his ability to poignantly mix mystery and humor"
+  },
+  {
+    "id": "1000016-thehorla",
+    "title": "The Horla",
+    "author": "Guy De Maupassant",
+    "genre": "horror",
+    "tag":"new releases, trending",
+    "summary": "'The Horla' is an 1887 short horror story written in the style of a journal by the French writer Guy de Maupassant."
+  },
+  {
+    "id": "1000017-carmilla",
+    "title": "Carmilla",
+    "author": "Sheridan Le Fanu",
+    "genre": "fiction",
+    "tag":"new releases",
+    "summary": "Carmilla is a gothic horror novel, the precursor of the vampire stories that inspired later works such as Dracula. It was published in 1872 and written by Sheridan Le Fanu, who gave the narrative different elements that make it enter the Gothic genre."
+  },
+  {
+    "id": "1000018-thecastleofotranto",
+    "title": "The Castle of Otranto",
+    "author": "Horace Walpole",
+    "genre": "fiction",
+    "tag": "trending",
+    "summary": "The Castle of Otranto is a novel by Horace Walpole. First published in 1764, it is generally regarded as the first gothic novel. In the second edition, Walpole applied the word 'Gothic' to the novel in the subtitle – A Gothic Story"
+  },
+  {
+    "id": "1000019-ligeia",
+    "title": "Ligeia",
+    "author": "Edgar Allan Poe",
+    "genre": "fiction",
+    "tag": "new releases, trending",
+    "summary": "'Ligeia' is an early short story by American writer Edgar Allan Poe, first published in 1838. The story follows an unnamed narrator and his wife Ligeia, a beautiful and intelligent raven-haired woman."
+  },
+  {
+    "id": "1000020-the10rulesofsuccess",
+    "title": "The 10 Rules of Success",
+    "author": "Paolo A. Ruggeri",
+    "genre": "self-help",
+    "tag":"new releases",
+    "summary": "LEARN TO LIVE BETTER, REACH HAPPINESS, & REALIZE YOUR DREAMS."
+  },
+  {
+    "id": "1000021-77goodhabitstoliveabetterlife",
+    "title": "77 Good Habits to Live a Better Life",
+    "author": "S.J. Scott",
+    "genre": "self-help",
+    "tag": "trending",
+    "summary": "Are you eager to improve your productivity? Gain more satisfaction from everyday tasks? Want to reach goals, realize dreams and live out aspirations? This book will help you acquire daily habits that will help you do these things and more."
+  },
+  {
+    "id": "1000022-howsuccessfulpeoplethink",
+    "title": "How Successful People Think",
+    "author": "John C. Maxwell",
+    "genre": "self-help",
+    "tag":"new releases",
+    "summary": "Good thinkers are always in demand. A person who knows how may always have a job, but the person who knows why will always be his boss. Good thinkers solve problems, they never lack ideas that can build an organization, and they always have hope for a better future."
+  },
+  {
+    "id": "1000023-thepowerofselfesteem",
+    "title": "The Power Of Self Esteem",
+    "author": "Nathaniel Branden",
+    "genre": "self-help",
+    "tag":"new releases",
+    "summary": "Self-esteem is the experience that we are appropriate to life and to the requirements of life."
+  },
+  {
+    "id": "1000024-takecontrol",
+    "title": "Take Control",
+    "author": "Michael Welton",
+    "genre": "self-help",
+    "tag":"new releases",
+    "summary": "In this book, expert personal development coach Michael Welton takes us to the edge of discoveries that explain the reason behind why habits are really important in our life and how negative habits can be changed."
+  },
+  {
+    "id": "1000025-investinghabits",
+    "title": "Investing Habits",
+    "author": "Steve Burns & Holly Burns",
+    "genre": "self-help",
+    "tag": "new releases, trending",
+    "summary": "Successful Investing takes time, discipline and patience. No matter how great the talent or effort, some things just take time: You can't produce a baby in one month by getting nine women pregnant."
+  },
+  {
+    "id": "1000026-thebookofsecretwisdom",
+    "title": "The Book of Secret Wisdom",
+    "author": "Zinovia Dushkova",
+    "genre": "self-help",
+    "tag": "new releases",
+    "summary": "The Prophetic Record of Human Destiny and Evolution."
+  },
+  {
+    "id": "1000027-50positivehabits",
+    "title": "50 Positive Habits",
+    "author": "Michael Chapman",
+    "genre": "self-help",
+    "tag": "new releases",
+    "summary": "This work will give you the opportunity to see the world differently. Through Author's own life experiences and struggles I have put together all the information you need to live a happier and healthier life"
+  },
+  {
+    "id": "1000028-damien",
+    "title": "Damien: A Mafia Romance",
+    "author": "Eric Steele",
+    "genre": "fiction",
+    "tag": "trending",
+    "summary": "It is not an ordinary story, but one that touches your heart and makes your heart beat faster."
+  },
+  {
+    "id": "1000029-detour",
+    "title": "Detour: Vampires in America",
+    "author": "D. B. Reynolds",
+    "genre": "horror",
+    "tag": "trending",
+    "summary": "Terrific writing, strong characters and world building, excellent storylines all help make Vampires in America a must read. ADEN is one of the best so far."
+  },
+  {
+    "id": "1000030-medicalmafia",
+    "title": "MEDICAL MAFIA",
+    "author": "Dr. Darrell Wolfe",
+    "genre": "self-help",
+    "tag": "trending",
+    "summary": "In Author's opinion the medical industry is nothing short of a “Church filled with health mysteries, illusions and unanswered questions.” This in itself leaves most people living in fear of their lives, doubting their own ability to Master their health and well-being."
+  },
+  {
+    "id": "1000031-iwonderwhy",
+    "title": "I Wonder Why",
+    "author": "Neeraja Raghavan",
+    "genre": "kids",
+    "tag": "trending",
+    "summary": "Childern's book"
+  },
+  {
+    "id": "1000032-loveneverfails",
+    "title": "Love Never Fails",
+    "author": "Kenneth E. Hagin",
+    "genre": "philosophy",
+    "tag": "new releases",
+    "summary": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law."
+  },
+  {
+    "id": "1000033-prayingtogetresults",
+    "title": "Praying To Get Results",
+    "author": "Kenneth E. Hagin",
+    "genre": "philosophy",
+    "tag": "new releases, trending",
+    "summary": "Praying always with all prayer and supplication in the Spirit.."
+  },
+  {
+    "id": "1000034-showdowsofdeceit",
+    "title": "SHADOWS OF DECEIT: UNVEILING THE DARKNESS WITHIN",
+    "author": "Vaibhav Garg",
+    "genre": "horror",
+    "tag": "new releases, trending",
+    "summary": "In the heart of Norville, where shadows clung to the city's secrets like a shroud, Detective John Stone moved through the urban labyrinth with a haunted gaze"
+  },
+  {
+    "id": "1000035-talesofthedreamerwitch",
+    "title": "Tales of the Dreamer Witch",
+    "author": "Tanya Ferris",
+    "genre": "horror",
+    "tag": "new releases, trending",
+    "summary": "5 fantasy stories"
+  },
+  {
+    "id": "1000036-tarnishedcrown",
+    "title": "TARNISHED CROWN",
+    "author": "Erin Watt",
+    "genre": "fiction",
+    "tag": "new releases",
+    "summary": "Two years ago, one mistake cost Gideon Royal the girl of his dreams. Since then he's become jaded and stoic, caught in a spiral that has him dealing with blackmail, heartache and loss"
+  },
+  {
+    "id": "1000037-theabundancebook",
+    "title": "The Abundance Book",
+    "author": "John Randolph Price",
+    "genre": "self-help",
+    "tag": "new releases, trending",
+    "summary": "Opening consciousness to the true Cause and Source of lavish abundance . . ."
+  },
+  {
+    "id": "1000038-thebillionairesecretheart",
+    "title": "The Billionaire's Secret Heart",
+    "author": "Ivy Layne",
+    "genre": "fiction",
+    "tag": "trending",
+    "summary": "The Billionaire's Secret Heart: A 'Scandals of the Bad Boy Billionaires' Romance"
+  },
+  {
+    "id": "1000039-thebillionairesecretlove",
+    "title": "The Billionaire's Secret Love",
+    "author": "Ivy Layne",
+    "genre": "fiction",
+    "tag": "trending",
+    "summary": "The Billionaire's Secret Heart: A Scandals of the Bad Boy Billionaires Novella"
+  },
+  {
+    "id": "1000040-thebillionairessnanny",
+    "title": "The Billionaire's Nanny",
+    "author": "J. L. Beck",
+    "genre": "fiction",
+    "tag": "new releases, trending",
+    "summary": "The Barnes twins need a nanny, and the curvy Cassie Moore looks to be the perfect match for their needs"
+  },
+  {
+    "id": "1000041-thebookoffiverings",
+    "title": "The Book of Five Rings",
+    "author": "Miyamoto Musashi",
+    "genre": "philosophy",
+    "tag": "trending",
+    "summary": "The Book of Five Rings is a text on kenjutsu and the martial arts in general, written by the Japanese swordsman Miyamoto Musashi around 1645."
+  },
+  {
+    "id": "1000042-thebookstoresisters",
+    "title": "The Book Store Sisters",
+    "author": "Alice Hoffman",
+    "genre": "fiction",
+    "tag": "new releases",
+    "summary": "Hoffman tells a beautiful story about two sisters who have lost their way, and the journey they take to find the way back."
+  },
+  {
+    "id": "1000043-theedens",
+    "title": "The Edens -  A Legacy Story",
+    "author": "Devney Perry ",
+    "genre": "fiction",
+    "tag": "new releases, trending",
+    "summary": "Anne Snow planned to ring in the 1988 New Year wearing pajamas and watching Unsolved Mysteries. Instead, she's been guilt tripped by her friends into a cabin getaway slash cross-country skiing fiasco. No sooner than she arrives, Anne realizes it's not a fiasco but a nightmare."
+  },
+  {
+    "id": "1000044-thegiftsofimperfection",
+    "title": "THE GIFTS OF Imperfection",
+    "author": "Brené Brown",
+    "genre": "fiction",
+    "tag": "trending",
+    "summary": "Let Go of Who You Think You're Supposed to Be and Embrace Who You Are"
+  },
+  {
+    "id": "1000045-themasteryoflove",
+    "title": "The Mastery of Love",
+    "author": "Don Miguel Ruiz",
+    "genre": "self-help",
+    "tag": "new releases, trending",
+    "summary": "A Practical Guide to the Art of Relationship by Don Miguel Ruiz discusses the intricacies of relationships through the lens of Toltec wisdom."
+  },
+  {
+    "id": "1000046-thepram",
+    "title": "The Pram",
+    "author": "Joe Hill",
+    "genre": "horror",
+    "tag": "new releases, trending",
+    "summary": "A husband's obsessive desire for a child leads to an unexpected manifestation of his yearning in a nightmarish short story about fatherhood dreams by New York Times bestselling author Joe Hill."
+  },
+  {
+    "id": "1000047-therise",
+    "title": "The Rise",
+    "author": "Ian Rankin",
+    "genre": "mystery",
+    "tag": "new releases, trending",
+    "summary": "Looming imposingly over Hyde Park, only multi-millionaires need apply for one of its sumptuous apartments. But when the young night concierge is found murdered in the building's lobby, the elite residents quickly find their gilded lifestyles under unwelcome police scrutiny."
+  },
+  {
+    "id": "1000048-twistedtales",
+    "title": "Twisted Tales",
+    "author": "Annette de Jonge",
+    "genre": "mystery",
+    "tag": "new releases, trending",
+    "summary": "Darkly comic stories with a mysterious twist, the tales set out to spook the brain and tickle the funny bone. A follow-up to the earlier Spine Chillers series. Darkly comic stories with a mysterious twist, the tales set out to spook the brain and tickle the funny bone."
+  },
+  {
+    "id": "1000049-unhinged",
+    "title": "Unhinged",
+    "author": "Vera Valentine",
+    "genre": "mystery",
+    "tag": "trending",
+    "summary": "When a man claiming to be her front door enters her dreams to warn her about an imminent threat to her life, Tana initially chalks it up to her weird late-night snacks. But she rethinks things when her earnest visitor insists he's also ready to protect her - in exchange for one hell of a favor."
+  }
+]

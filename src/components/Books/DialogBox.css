@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+.dialog-box-overlay {
+    background: rgba(0, 0, 0, 0.82);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.dialog-box {
+    padding: 3vh;
+    border-radius: 2vh;
+    text-align: center;
+    width: 50vw;
+    height: 94vh;
+    overflow-y: auto;
+    position: relative;
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+.dialog-box::-webkit-scrollbar {
+    display: none;
+}
+
+.dialog-box-header-book-title {
+    font-size: 4vh;
+    display: flex;
+    margin-bottom: 0.5vh;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.dialog-box-header-book-author {
+    font-size: 3.5vh;
+    color: darkgray;
+    margin-top: 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+
+.dialog-box-book-content {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-bottom: 5vh;
+}
+
+.dialog-box-book-image-container {
+    background-color: white;
+    margin-top: 5vh;
+    height: 50vh;
+    width: 17vw;
+}
+  
+.book-cover {
+    height: 50vh;
+    width: 17vw;
+}
+
+.book-description-container {
+    margin-top: 1.5vh;
+    margin-left: 5vh;
+}
+
+.book-description {
+    font-size: 3vh;
+}
+
+.dialog-box-buttons {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.read-button, .favorites-button {
+    color: white;
+    border: none;
+    padding: 2vh 2vw;
+    font-size: 3vh;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.read-button {
+    background-color: #6a5acd;
+}
+
+.favorites-button {
+    background-color: #555;
+    margin-left: 1vh;
+}
+
+/* .enact_sandstone_Button_Button_button__6h3wK.enact_sandstone_Button_Button_minWidth__WLcKK {
+    min-width: 10vh;
+} */

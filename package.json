@@ -1,0 +1,52 @@
+{
+	"name": "smart-read-enact",
+	"version": "1.0.0",
+	"description": "A general template for an Enact Sandstone application.",
+	"author": "",
+	"main": "src/index.js",
+	"scripts": {
+		"serve": "enact serve",
+		"pack": "enact pack",
+		"pack-p": "enact pack -p",
+		"watch": "enact pack --watch",
+		"clean": "enact clean",
+		"lint": "enact lint .",
+		"license": "enact license",
+		"test": "enact test",
+		"test-watch": "enact test --watch"
+	},
+	"license": "UNLICENSED",
+	"private": true,
+	"repository": "",
+	"enact": {
+		"theme": "sandstone"
+	},
+	"eslintConfig": {
+		"extends": "enact-proxy"
+	},
+	"eslintIgnore": [
+		"node_modules/*",
+		"build/*",
+		"dist/*"
+	],
+	"dependencies": {
+		"@enact/cli": "^6.1.2",
+		"@enact/core": "^4.8.0",
+		"@enact/i18n": "^4.8.0",
+		"@enact/sandstone": "^2.8.0",
+		"@enact/spotlight": "^4.8.0",
+		"@enact/ui": "^4.8.0",
+		"eslint": "^9.9.0",
+		"@fortawesome/fontawesome-free": "^6.6.0",
+		"ilib": "^14.19.0",
+		"pdfjs-dist": "^4.5.136",
+		"prop-types": "^15.8.1",
+		"react": "^18.2.0",
+		"react-dom": "^18.2.0",
+		"web-vitals": "^3.5.1"
+	},
+	"devDependencies": {
+		"eslint-config-enact-proxy": "^1.0.7",
+		"eslint-plugin-jest": "^28.8.0"
+	}
+}

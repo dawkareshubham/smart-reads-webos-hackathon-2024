@@ -1,0 +1,52 @@
+/* AudioPlayer.css */
+
+.audioPlayer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5vh;
+}
+
+.mediaControls {
+  display: flex;
+  gap: 5vh;
+}
+
+.audio-control {
+  background: linear-gradient(135deg, #1DB954, #0A84FF);
+  font-size: 4vh;
+  cursor: pointer;
+  color: #E0E0E0;
+  border: 2px solid #E0E0E0; /* Border color and width */
+  border-radius: 20px; /* Optional: rounded corners */
+}
+
+.audio-control:focus, .audio-control:hover {
+  background: (135deg, #0A84FF, #1DB954);
+  color: #333;
+  transform: scale(1.2);
+}
+
+.controlButton {
+  padding: 0.5vh 1vh;
+  font-size: 2vh;
+  cursor: pointer;
+}
+
+.controlButton.focused {
+  border: 2px solid #00f;
+  background-color: #ddd;
+}
+
+.progressBarContainer {
+  display: flex;
+  align-items: center;
+  gap: 1vh;
+  font-size: 2vh;
+}
+
+progress {
+  width: 25vh;
+  height: 0.5vh;
+}

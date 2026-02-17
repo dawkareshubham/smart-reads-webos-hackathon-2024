@@ -1,0 +1,64 @@
+/* General reset for the body */
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Container for the PDF viewer */
+#pdf-container {
+  flex: 1; /* Fill available space above controls */
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.5vh;
+}
+
+/* Styling for the canvas where the PDF page will be rendered */
+canvas {
+  max-width: 100%;
+  max-height: calc(100vh - 15vh); /* Adjust height to fit within available space */
+  transition: opacity 0.5s ease-in-out;
+  opacity: 0;
+}
+
+canvas.visible {
+  opacity: 1;
+}
+
+/* Container for the audio controls and page navigation buttons */
+#audio-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Styling for the audio element */
+audio {
+  margin: 0 1vh;
+}
+
+/* Styling for the navigation buttons */
+button {
+  background: none;
+  border: none;
+  font-size: 5vh; /* Arrow size */
+  cursor: pointer;
+  color: beige;
+}
+
+button:focus {
+  outline: none;
+}
+
+/* Styling for the page number display */
+#page-num {
+  display: flex;
+  font-size: 1.5vh;
+  line-height: 1.5vh;
+  justify-content: center;
+}

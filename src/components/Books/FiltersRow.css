@@ -1,0 +1,55 @@
+.filters-row-container {
+  margin-left: 0.7rem;
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  white-space: nowrap;
+  padding: 10px;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  margin-top: 15vh;
+  margin-bottom: 7vh;
+  justify-content: center;
+
+  .enact_sandstone_Button_Button_button__Suavk.neutral::before {
+    background-color: unset !important;
+  }
+  .enact_sandstone_Button_Button_button__Suavk.neutral .enact_sandstone_Button_Button_bg__sPcj1 {
+    background-color: unset !important;
+  }
+}
+
+.filter-button {
+  margin-right: 10px;
+  width: 30vw;
+  height: 15vh;
+  padding: 8px 12px;
+  font-size: 0.8rem;
+  min-width: auto;
+  height: 40px;
+  background: linear-gradient(135deg, #1DB954, #0A84FF); /* Gradient background */
+  color: #E0E0E0; /* Light text color */
+  border: none; /* Remove default border */
+  border-radius: 8px; /* Rounded corners */
+  cursor: pointer; /* Pointer cursor on hover */
+  transition: background-color 0.3s ease-in-out; /* Smooth transition for background color */
+}
+
+.filter-button.selected {
+  outline: 10px solid #E6E6E6; /* Start with a cyan outline */
+
+}
+
+.filter-button:hover, .filter-button:focus {
+  transform: scale(1.09);
+  background: linear-gradient(135deg, #0A84FF, #1DB954); /* Inverted gradient on hover */
+}
+
+/* .filters-row-button {
+  margin-right: 10px;
+  padding: 8px 12px;
+  font-size: 0.8rem;
+  min-width: auto;
+  height: 40px; 
+} */

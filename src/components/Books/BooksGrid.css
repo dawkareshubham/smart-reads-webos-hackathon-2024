@@ -1,0 +1,63 @@
+.search-box-container {
+    display: flex;
+    position: fixed;
+    top: 3vh;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.search-box-container > div:first-child > span {
+        font-size: 24px !important;
+        line-height: 16px !important;
+        color: #E6E6E6;
+}
+
+.search-box-container > div:first-child {
+    border-radius: 1.25rem;
+    > div:first-child {
+        background-color: unset !important;
+    }
+    > div:first-child:hover,
+    > div:first-child:focus {
+        background-color: unset !important;
+    }
+}
+
+.search-icon {
+    position: absolute;
+    transform: translateX(-45%);
+    top: 1.5vh;
+    height: 2rem;
+}
+
+.input-field {
+    height: 2rem !important;
+    padding: 12px 20px;
+    border: none;
+    background-color: rgba(63, 62, 62, 0.2) !important ; /* Slightly transparent background */
+    color: #E6E6E6 !important; /* Light text color */
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease-in-out, background-color 0.3s ease-in-out;
+}
+
+.input-field:focus {
+    border: 2px solid #1DB954; /* Accent color for bottom border on focus */
+    background-color: rgba(63, 62, 62, 0.2) !important;
+    color: #E6E6E6 !important;
+    input {
+        color: #E6E6E6 !important;
+    }
+}
+input {
+    color: #E6E6E6 !important;
+}
+
+input::placeholder {
+    color: #E6E6E6 !important;
+}
+
+/* Input field placeholder styling */
+.input-field::placeholder {
+    color: #E6E6E6 !important; /* Slightly dimmed color for the placeholder */
+}

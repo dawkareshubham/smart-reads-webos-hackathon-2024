@@ -1,0 +1,45 @@
+.app {
+	/* styles can be put here */
+	background: linear-gradient(135deg, #121212, #1A1A2E);
+
+	.filter-button {
+		>div:first-child {
+			background: unset !important;
+		}
+	}
+
+	/* .enact_sandstone_Button_Button_button__Suavk.neutral::before {
+		background: unset !important;
+	  }
+	.enact_sandstone_Button_Button_button__Suavk.neutral .enact_sandstone_Button_Button_bg__sPcj1 {
+	background: linear-gradient(135deg, #1DB954, #0A84FF);
+	} */
+	 div[role='tablist'] {
+		> div::before {
+			margin: 20px;
+			background: linear-gradient(135deg, #1DB954, #0A84FF) !important;
+			background-color: #E6E6E6 !important;
+		}
+	 }
+
+	 div[role="button"] {
+		> div:first-child {
+			background: linear-gradient(135deg, #1DB954, #0A84FF) !important;
+		}
+	 }
+	.thumbnail {
+		transform: scale(0.83);
+	}
+	  /* Focused state styling */
+	  .input-field:focus {
+		> div:first-child {
+		  background-color: unset !important;
+		}
+	  }
+	  /* .enact_sandstone_ImageItem_ImageItem_imageItem__iMgUd.neutral::before {
+		background-color: unset !important;
+	  }
+      .enact_sandstone_Input_InputField_inputField__Nsrof.neutral.spottable:focus .enact_sandstone_Input_InputField_bg__Sz8ER {
+		background-color: unset !important;
+	  } */
+}
